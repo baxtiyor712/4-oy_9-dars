@@ -1,0 +1,23 @@
+[
+    {
+        "id": "c16a9c8a-5b02-4919-8cde-ae3bf3ee4acb",
+        "title": "Burger",
+        "new_price": "3$",
+        "old_price": "5$",
+        "imgUrl": "https://picsum.photos/1200/1200"
+    },
+    {
+        "id": "28314490-adac-4b1f-a85d-8e1717a40bd1",
+        "title": "Lavash",
+        "new_price": "5$",
+        "old_price": "8$",
+        "imgUrl": "https://picsum.photos/1200/1200"
+    },
+    {
+        "id": "2437b539-0d96-483d-84a8-b6ffde612766",
+        "title": "cola",
+        "new_price": "4",
+        "old_price": "12",
+        "imgUrl": "img/fastfood.png"
+    }
+]
